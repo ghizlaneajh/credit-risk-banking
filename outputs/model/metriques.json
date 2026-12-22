@@ -1,0 +1,212 @@
+{
+  "modele_retenu": "Régression logistique",
+  "roc_auc_test": 0.7616,
+  "pr_auc_test": 0.3362,
+  "brier_test": 0.1997,
+  "seuil_05": {
+    "Seuil": 0.5,
+    "Rappel": 0.6968,
+    "Precision": 0.2281,
+    "F1": 0.3437,
+    "TN": 31152,
+    "FP": 13987,
+    "FN": 1798,
+    "TP": 4133
+  },
+  "seuil_rappel": {
+    "Seuil": 0.411,
+    "Rappel": 0.8083,
+    "Precision": 0.1917,
+    "F1": 0.3099,
+    "TN": 24928,
+    "FP": 20211,
+    "FN": 1137,
+    "TP": 4794
+  },
+  "seuil_rappel_valeur": 0.411,
+  "charge_estimee_retenue": false,
+  "gain_pr_auc_charge": -0.0,
+  "comparaison_cv": [
+    {
+      "Modèle": "Régression logistique",
+      "ROC-AUC_CV": 0.7559,
+      "ROC-AUC_CV_ecart": 0.0032,
+      "PR-AUC_CV": 0.3264,
+      "PR-AUC_CV_ecart": 0.0043
+    },
+    {
+      "Modèle": "HistGradientBoosting",
+      "ROC-AUC_CV": 0.7514,
+      "ROC-AUC_CV_ecart": 0.0032,
+      "PR-AUC_CV": 0.3182,
+      "PR-AUC_CV_ecart": 0.0045
+    },
+    {
+      "Modèle": "Random Forest",
+      "ROC-AUC_CV": 0.7371,
+      "ROC-AUC_CV_ecart": 0.0034,
+      "PR-AUC_CV": 0.2985,
+      "PR-AUC_CV_ecart": 0.004
+    }
+  ],
+  "bandes": [
+    {
+      "Bande": "Faible",
+      "Effectif": 16895,
+      "Defauts": 559,
+      "Taux_defaut_observe_%": 3.31,
+      "Seuils_probabilite": "<= 0.306"
+    },
+    {
+      "Bande": "Moyen",
+      "Effectif": 17007,
+      "Defauts": 1353,
+      "Taux_defaut_observe_%": 7.96,
+      "Seuils_probabilite": "0.306 - 0.513"
+    },
+    {
+      "Bande": "Élevé",
+      "Effectif": 17168,
+      "Defauts": 4019,
+      "Taux_defaut_observe_%": 23.41,
+      "Seuils_probabilite": "> 0.513"
+    }
+  ],
+  "bandes_seuils": [
+    0.306,
+    0.513
+  ],
+  "erreurs_effectifs": {
+    "Défauts détectés (TP)": 4794,
+    "Défauts manqués (FN)": 1137,
+    "Fausses alertes (FP)": 20211,
+    "Bons prêts validés (TN)": 24928
+  },
+  "importance_top": [
+    {
+      "Variable": "Âge",
+      "Importance": 0.0833776497356018,
+      "Ecart_type": 0.004188845478367879
+    },
+    {
+      "Variable": "Ratio_Montant_Revenu",
+      "Importance": 0.05806459479300434,
+      "Ecart_type": 0.002240694438376217
+    },
+    {
+      "Variable": "Taux_Intérêt",
+      "Importance": 0.049931382473340946,
+      "Ecart_type": 0.0009038492942310512
+    },
+    {
+      "Variable": "Ancienneté_Emploi_Mois",
+      "Importance": 0.02749409144501045,
+      "Ecart_type": 0.0022602860870261123
+    },
+    {
+      "Variable": "Type_Emploi",
+      "Importance": 0.005754806965375292,
+      "Ecart_type": 0.0004611327914147207
+    },
+    {
+      "Variable": "Présence_CoEmprunteur",
+      "Importance": 0.005687675068522235,
+      "Ecart_type": 0.0002750147757978902
+    },
+    {
+      "Variable": "Situation_Familiale",
+      "Importance": 0.002905295693598919,
+      "Ecart_type": 0.0005659881994225542
+    },
+    {
+      "Variable": "Niveau_Étude",
+      "Importance": 0.002615368195265644,
+      "Ecart_type": 0.0005503253469994586
+    }
+  ],
+  "courbes_test": {
+    "Régression logistique": {
+      "roc_auc": 0.7616,
+      "pr_auc": 0.3362
+    },
+    "Random Forest": {
+      "roc_auc": 0.7449,
+      "pr_auc": 0.309
+    },
+    "HistGradientBoosting": {
+      "roc_auc": 0.7578,
+      "pr_auc": 0.3303
+    }
+  },
+  "taux_global": 11.61,
+  "n_prets": 255347,
+  "n_defauts": 29653,
+  "hypotheses": {
+    "H1_revenu": [
+      13.96,
+      9.27
+    ],
+    "H2_score": [
+      12.48,
+      10.75
+    ],
+    "H3_montant": [
+      9.25,
+      13.98
+    ],
+    "H5_dti": [
+      11.09,
+      12.15
+    ]
+  },
+  "effets_top": [
+    {
+      "Variable": "Ratio_Montant_Revenu",
+      "Type": "numérique",
+      "Taille_effet": 0.5586,
+      "Mesure": "|d de Cohen|"
+    },
+    {
+      "Variable": "Âge",
+      "Type": "numérique",
+      "Taille_effet": 0.5237,
+      "Mesure": "|d de Cohen|"
+    },
+    {
+      "Variable": "Taux_Intérêt",
+      "Type": "numérique",
+      "Taille_effet": 0.4097,
+      "Mesure": "|d de Cohen|"
+    },
+    {
+      "Variable": "Revenu_Annuel",
+      "Type": "numérique",
+      "Taille_effet": 0.3094,
+      "Mesure": "|d de Cohen|"
+    },
+    {
+      "Variable": "Ancienneté_Emploi_Mois",
+      "Type": "numérique",
+      "Taille_effet": 0.3039,
+      "Mesure": "|d de Cohen|"
+    },
+    {
+      "Variable": "Montant_Prêt",
+      "Type": "numérique",
+      "Taille_effet": 0.2705,
+      "Mesure": "|d de Cohen|"
+    },
+    {
+      "Variable": "Score_Crédit",
+      "Type": "numérique",
+      "Taille_effet": 0.1066,
+      "Mesure": "|d de Cohen|"
+    },
+    {
+      "Variable": "Nombre_Lignes_Crédit",
+      "Type": "numérique",
+      "Taille_effet": 0.0884,
+      "Mesure": "|d de Cohen|"
+    }
+  ]
+}
