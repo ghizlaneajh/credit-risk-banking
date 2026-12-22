@@ -1,4 +1,4 @@
-# Anticiper le défaut de paiement pour mieux piloter le risque crédit
+# Anticiper le défaut de paiement
 
 **Analyse et modélisation prédictive de 255 347 prêts en Python — audit des données, facteurs de risque, score en 3 bandes et recommandations d'octroi**
 
