@@ -1,0 +1,23 @@
+﻿Variable,Type,Manquantes,Modalites_ou_exemple
+ID_Pret,str,0,"I38PQUQS96, HPSK72WA7R, C1OZ6DPJ8Y, V2KKSFM3UN, EY08JDHTZP, A9S62RQ7US"
+Âge,int64,0,18 à 69
+Revenu_Annuel,int64,0,15000 à 149999
+Montant_Prêt,int64,0,5000 à 249999
+Score_Crédit,int64,0,300 à 849
+Ancienneté_Emploi_Mois,int64,0,0 à 119
+Nombre_Lignes_Crédit,int64,0,1 à 4
+Taux_Intérêt,float64,0,2.0 à 25.0
+Durée_Prêt_Mois,int64,0,12 à 60
+Ratio_Dette_Revenu,float64,0,0.1 à 0.9
+Niveau_Étude,str,0,"Licence, Master, Lycée, Doctorat"
+Type_Emploi,str,0,"Temps plein, Sans emploi, Travailleur indépendant, Temps partiel"
+Situation_Familiale,str,0,"Divorcé(e), Marié(e), Célibataire"
+Possession_Hypothecaire,str,0,"Oui, Non"
+Personnes_A_Charge,str,0,"Oui, Non"
+Objet_Prêt,str,0,"Autre, Automobile, Professionnel, Immobilier, Études"
+Présence_CoEmprunteur,str,0,"Oui, Non"
+Défaut_Paiement,str,0,"Non, Oui"
+Tranche_Age,category,0,18-30 ans à 61 ans et +
+Ratio_Montant_Revenu,float64,0,0.0337 à 16.5325
+Tranche_Score,category,0,300-499 à 700-849
+Charge_Remboursement_Estimee,float64,0,0.0082 à 18.0861

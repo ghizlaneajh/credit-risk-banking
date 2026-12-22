@@ -1,0 +1,5 @@
+﻿Groupe,Effectif,Âge,Revenu_Annuel,Montant_Prêt,Score_Crédit,Ancienneté_Emploi_Mois,Nombre_Lignes_Crédit,Taux_Intérêt,Durée_Prêt_Mois,Ratio_Dette_Revenu,Ratio_Montant_Revenu
+Défauts détectés (TP),4794,33.29,67652.34,151661.66,553.23,46.2,2.62,16.89,36.24,0.51,3.65
+Défauts manqués (FN),1137,48.86,88109.92,116521.63,587.88,64.64,2.46,11.76,35.35,0.48,1.63
+Fausses alertes (FP),20211,36.18,76549.22,139192.57,558.34,50.6,2.59,15.89,36.17,0.51,2.65
+Bons prêts validés (TN),24928,51.07,89666.44,114485.69,589.68,68.83,2.4,11.01,36.19,0.49,1.54

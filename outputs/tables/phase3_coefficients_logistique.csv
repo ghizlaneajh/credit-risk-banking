@@ -1,0 +1,33 @@
+﻿Variable_codee,Coefficient
+num__Âge,-0.5915122044373291
+num__Ratio_Montant_Revenu,0.47230441986647126
+num__Taux_Intérêt,0.467397259505239
+num__Ancienneté_Emploi_Mois,-0.3409382696557224
+cat__Type_Emploi_Temps plein,-0.2668872077079974
+cat__Présence_CoEmprunteur_Oui,-0.1831136140065671
+cat__Objet_Prêt_Immobilier,-0.18203099471960857
+cat__Personnes_A_Charge_Oui,-0.17957491144765875
+cat__Type_Emploi_Sans emploi,0.17172922307762042
+cat__Situation_Familiale_Marié(e),-0.15224608974481887
+cat__Niveau_Étude_Doctorat,-0.14670981093307517
+cat__Possession_Hypothecaire_Oui,-0.13170092616500503
+num__Score_Crédit,-0.12576712319491531
+cat__Niveau_Étude_Lycée,0.11374312393997674
+num__Nombre_Lignes_Crédit,0.10565570367222431
+cat__Niveau_Étude_Master,-0.10456532000050246
+cat__Présence_CoEmprunteur_Non,0.08081492432685689
+cat__Personnes_A_Charge_Non,0.07727622176794348
+cat__Objet_Prêt_Professionnel,0.07456718966961803
+num__Ratio_Dette_Revenu,0.0703093836489308
+cat__Situation_Familiale_Divorcé(e),0.049474125873876104
+cat__Niveau_Étude_Licence,0.035233317313926336
+cat__Possession_Hypothecaire_Non,0.029402236485319054
+num__Revenu_Annuel,0.018710997288668683
+cat__Type_Emploi_Travailleur indépendant,-0.013115076065905295
+cat__Type_Emploi_Temps partiel,0.005974371016609568
+cat__Objet_Prêt_Automobile,0.005423403316409046
+num__Montant_Prêt,0.004252558617776122
+cat__Situation_Familiale_Célibataire,0.00047327419125859293
+num__Durée_Prêt_Mois,-0.0003760078127921088
+cat__Objet_Prêt_Autre,-0.00020466198771202542
+cat__Objet_Prêt_Études,-5.3625958376248006e-05

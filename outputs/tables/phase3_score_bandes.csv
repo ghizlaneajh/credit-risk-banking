@@ -1,0 +1,4 @@
+﻿Bande,Effectif,Defauts,Taux_defaut_observe_%,Seuils_probabilite
+Faible,16895,559,3.31,<= 0.306
+Moyen,17007,1353,7.96,0.306 - 0.513
+Élevé,17168,4019,23.41,> 0.513

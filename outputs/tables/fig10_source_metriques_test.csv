@@ -1,0 +1,4 @@
+﻿Modèle,roc_auc,pr_auc
+Régression logistique,0.7616,0.3362
+Random Forest,0.7449,0.309
+HistGradientBoosting,0.7578,0.3303

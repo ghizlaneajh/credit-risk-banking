@@ -1,0 +1,19 @@
+﻿Variable,Objet_Prêt,Effectif,Defauts,Taux_defaut_%,Type_Emploi,Situation_Familiale,Possession_Hypothecaire,Personnes_A_Charge,Présence_CoEmprunteur
+Objet_Prêt,Immobilier,51286,5249,10.23,,,,,
+Objet_Prêt,Autre,50914,6002,11.79,,,,,
+Objet_Prêt,Études,51005,6038,11.84,,,,,
+Objet_Prêt,Automobile,50844,6041,11.88,,,,,
+Objet_Prêt,Professionnel,51298,6323,12.33,,,,,
+Type_Emploi,,63656,6024,9.46,Temps plein,,,,
+Type_Emploi,,63706,7302,11.46,Travailleur indépendant,,,,
+Type_Emploi,,64161,7677,11.97,Temps partiel,,,,
+Type_Emploi,,63824,8650,13.55,Sans emploi,,,,
+Situation_Familiale,,85302,8869,10.4,,Marié(e),,,
+Situation_Familiale,,85012,10127,11.91,,Célibataire,,,
+Situation_Familiale,,85033,10657,12.53,,Divorcé(e),,,
+Possession_Hypothecaire,,127677,13892,10.88,,,Oui,,
+Possession_Hypothecaire,,127670,15761,12.35,,,Non,,
+Personnes_A_Charge,,127742,13416,10.5,,,,Oui,
+Personnes_A_Charge,,127605,16237,12.72,,,,Non,
+Présence_CoEmprunteur,,127701,13230,10.36,,,,,Oui
+Présence_CoEmprunteur,,127646,16423,12.87,,,,,Non

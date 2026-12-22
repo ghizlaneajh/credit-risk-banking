@@ -1,0 +1,4 @@
+﻿Modèle,ROC-AUC_CV,ROC-AUC_CV_ecart,PR-AUC_CV,PR-AUC_CV_ecart
+Régression logistique,0.7559,0.0032,0.3264,0.0043
+HistGradientBoosting,0.7514,0.0032,0.3182,0.0045
+Random Forest,0.7371,0.0034,0.2985,0.004

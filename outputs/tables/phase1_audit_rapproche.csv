@@ -1,0 +1,10 @@
+﻿Variable,Manquantes,Moyenne_Python,Moyenne_PowerQuery,Min_Python,Min_PowerQuery,Max_Python,Max_PowerQuery,Rapprochement
+Âge,0,43.5,43.5,18.0,18.0,69.0,69.0,OK
+Revenu_Annuel,0,82499.3,82499.0,15000.0,15000.0,149999.0,149999.0,OK
+Montant_Prêt,0,127578.87,127578.0,5000.0,5000.0,249999.0,249999.0,OK
+Score_Crédit,0,574.26,574.26,300.0,300.0,849.0,849.0,OK
+Ancienneté_Emploi_Mois,0,59.54,59.54,0.0,0.0,119.0,119.0,OK
+Taux_Intérêt,0,13.49,13.5,2.0,2.0,25.0,25.0,OK
+Ratio_Dette_Revenu,0,0.5,0.5,0.1,0.1,0.9,0.9,OK
+Durée_Prêt_Mois,0,36.03,36.0,12.0,12.0,60.0,60.0,OK
+ENSEMBLE,0,,,,,,,OK

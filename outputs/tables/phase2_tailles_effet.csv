@@ -1,0 +1,18 @@
+﻿Variable,Type,Taille_effet,Mesure
+Ratio_Montant_Revenu,numérique,0.5586,|d de Cohen|
+Âge,numérique,0.5237,|d de Cohen|
+Taux_Intérêt,numérique,0.4097,|d de Cohen|
+Revenu_Annuel,numérique,0.3094,|d de Cohen|
+Ancienneté_Emploi_Mois,numérique,0.3039,|d de Cohen|
+Montant_Prêt,numérique,0.2705,|d de Cohen|
+Score_Crédit,numérique,0.1066,|d de Cohen|
+Nombre_Lignes_Crédit,numérique,0.0884,|d de Cohen|
+Ratio_Dette_Revenu,numérique,0.06,|d de Cohen|
+Type_Emploi,catégorielle,0.0455,V de Cramér
+Présence_CoEmprunteur,catégorielle,0.0391,V de Cramér
+Personnes_A_Charge,catégorielle,0.0347,V de Cramér
+Niveau_Étude,catégorielle,0.029,V de Cramér
+Situation_Familiale,catégorielle,0.028,V de Cramér
+Possession_Hypothecaire,catégorielle,0.0229,V de Cramér
+Objet_Prêt,catégorielle,0.0224,V de Cramér
+Durée_Prêt_Mois,numérique,0.0017,|d de Cohen|
